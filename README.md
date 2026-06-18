@@ -68,7 +68,7 @@ Developing scalable and responsive web applications with modern frontend and bac
 
 * 💼 **LinkedIn:** https://linkedin.com/in/your-profile
 * 🌐 **Portfolio:** https://your-portfolio.com
-* 📧 **Email:** [your.email@example.com](mailto:your.email@example.com)
+* 📧 **Email:** [alengigs459@gmail.com]
 
 ---
 
